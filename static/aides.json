@@ -1,0 +1,232 @@
+[
+  {
+    "slug": "jei",
+    "title": "Jeune entreprise innovante (JEI)",
+    "description": "Une nouvelle entreprise qui investit dans la recherche et le développement (R&D) a le statut de jeune entreprise innovante (JEI), de jeune entreprise universitaire (JEU) ou de jeune entreprise de croissance (JEC). Elle peut bénéficier d'exonérations fiscales et sociales.",
+    "typeAide": {
+      "slug": "statut-fiscal",
+      "label": "Statut Fiscal",
+      "iconName": "ri:chat-check-line"
+    },
+    "instructeur": "DGFIP",
+    "usage": "jeune-entreprise",
+    "textesLoi": [
+      {
+        "label": "Code général des impôts : articles 44 sexies-0 A et sexies A",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044992166"
+      },
+      {
+        "label": "Décret n°2008-1560 du 31 décembre 2008 sur la convention liant une jeune entreprise innovante et un établissement d'enseignement supérieur",
+        "url": "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000020083856/"
+      },
+      {
+        "label": "Décret n°2004-581 du 21 juin 2004 instituant une exonération des cotisations patronales de sécurité sociale en faveur de la jeune entreprise innovante",
+        "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000250574/"
+      },
+      {
+        "label": "Bofip-Impôts n° BOI-BIC-CHAMP-80-20-20 relatif à l'exonération des JEI",
+        "url": "http://bofip.impots.gouv.fr/bofip/6385-PGP"
+      },
+      {
+        "label": "Bofip-Impôts n° BOI-lettre-000186-20140728- Modèle de demande d'avis au titre du dispositif de jeune entreprise innovante (JEI)",
+        "url": "http://bofip.impots.gouv.fr/bofip/7237-PGP"
+      },
+      {
+        "label": "Lettre circulaire n°2009-091 du 8 décembre 2009 sur l'exonération de cotisations patronales pour les JEU (PDF - 0)",
+        "url": "https://www.urssaf.fr/files/live/sites/urssaffr/files/outils-documentation/outils/lettres-circulaires/2009/ref_lc2009-091.pdf"
+      },
+      {
+        "label": "Lettre circulaire n°2009-091 du 8 décembre 2009 sur l'exonération de cotisations patronales pour les JEU (PDF - 0)  Lettre circulaire n°2015-0000048 du 20 octobre 2015 sur l'exonération de cotisations patronales pour les jeunes entreprises innovantes (PDF - 0)",
+        "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/content_migration/document/CIRC_ACOSS-2015-0000048_908651.pdf"
+      }
+    ],
+    "content": "Une nouvelle entreprise qui investit dans la recherche et le développement (R&D) a le statut de jeune entreprise innovante (JEI), de jeune entreprise universitaire (JEU) ou de jeune entreprise de croissance (JEC). Elle peut bénéficier d'exonérations fiscales et sociales.\n\n## Comment en bénéficier ?\n\nAucune demande formelle n’est requise. Il suffit de mentionner le statut JEI dans la déclaration fiscale de l’entreprise et de justifier du respect des conditions, notamment en matière de dépenses de R&D.\n\nUne entreprise qui souhaite savoir si elle remplit les conditions pour être une JEI peut envoyer à l'administration fiscale une demande d'avis.\n\nCette demande doit être faite en prenant en compte le modèle suivant : [Modèle de demande d’avis pour le statut de Jeune Entreprise Innovante (JEI)](https://bofip.impots.gouv.fr/bofip/7237-PGP.html/identifiant=BOI-LETTRE-000186-20140728)\n\nElle doit être adressée par lettre recommandée avec accusé de réception ou par remise directe contre décharge à la direction départementale des finances publiques dont l'entreprise dépend.\n\n## En savoir plus\n\n[Consultez la fiche Jeune Entreprise Innovante sur service-public.fr pour vérifier les conditions d’éligibilité et les avantages sociaux et fiscaux associés.](https://entreprendre.service-public.fr/vosdroits/F31188)"
+  },
+  {
+    "slug": "jec",
+    "title": "Jeune Entreprise de Croissance (JEC)",
+    "description": "Une entreprise en forte croissance peut, sous certaines conditions, bénéficier du statut de Jeune Entreprise de Croissance (JEC). Ce statut lui permet d'accéder à des exonérations fiscales et sociales, à condition qu’elle réalise des dépenses de recherche et développement (R&D).",
+    "typeAide": {
+      "slug": "statut-fiscal",
+      "label": "Statut Fiscal",
+      "iconName": "ri:chat-check-line"
+    },
+    "instructeur": "DGFiP",
+    "usage": "jeune-entreprise",
+    "textesLoi": [
+      {
+        "label": "Code général des impôts : articles 44 sexies-0 A et sexies A",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044992166"
+      },
+      {
+        "label": "Décret n°2008-1560 du 31 décembre 2008 sur la convention liant une jeune entreprise innovante et un établissement d'enseignement supérieur",
+        "url": "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000020083856/"
+      },
+      {
+        "label": "Décret n°2004-581 du 21 juin 2004 instituant une exonération des cotisations patronales de sécurité sociale en faveur de la jeune entreprise innovante",
+        "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000250574/"
+      },
+      {
+        "label": "Bofip-Impôts n° BOI-BIC-CHAMP-80-20-20 relatif à l'exonération des JEI",
+        "url": "http://bofip.impots.gouv.fr/bofip/6385-PGP"
+      },
+      {
+        "label": "Bofip-Impôts n° BOI-lettre-000186-20140728- Modèle de demande d'avis au titre du dispositif de jeune entreprise innovante (JEI)",
+        "url": "http://bofip.impots.gouv.fr/bofip/7237-PGP"
+      },
+      {
+        "label": "Lettre circulaire n°2009-091 du 8 décembre 2009 sur l'exonération de cotisations patronales pour les JEU (PDF - 0)",
+        "url": "https://www.urssaf.fr/files/live/sites/urssaffr/files/outils-documentation/outils/lettres-circulaires/2009/ref_lc2009-091.pdf"
+      },
+      {
+        "label": "Lettre circulaire n°2015-0000048 du 20 octobre 2015 sur l'exonération de cotisations patronales pour les jeunes entreprises innovantes (PDF - 0)",
+        "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/content_migration/document/CIRC_ACOSS-2015-0000048_908651.pdf"
+      }
+    ],
+    "content": "Une entreprise en forte croissance peut, sous certaines conditions, bénéficier du statut de **Jeune Entreprise de Croissance (JEC)**. Ce statut lui permet d'accéder à des exonérations fiscales et sociales, à condition qu’elle réalise des dépenses de recherche et développement (R&D).\n\n## Comment en bénéficier ?\n\nL’attribution du statut n’est pas automatique. Les démarches dépendent de l’exonération visée.\n\n### Exonération d’impôt sur les bénéfices\n\nUne JEC créée avant le 1er janvier 2024 peut bénéficier d'une exonération d'impôts sur les bénéfices égale à 100 % lors de son 1er exercice bénéficiaire. Elle peut ensuite bénéficier d'une exonération de 50 % pour l'exercice bénéficiaire suivant. L'exonération d'impôt sur les bénéfices s'applique aux exercices clos à partir du 1er juin 2024.\n\nLorsque la JEC ne remplit plus une des conditions requises, elle perd le bénéfice de l'exonération totale pour son 1er exercice bénéficiaire. En revanche, elle peut bénéficier d'une exonération à hauteur de **50 % pour l'exercice au cours duquel elle a cessé de remplir les conditions et pour l'exercice suivant**.\n\n> À savoir : Les JEC créées à partir du 1er janvier 2024 ne peuvent pas bénéficier d'une exonération d'impôt sur les bénéfices.\n\n### Exonérations locales (taxe foncière, CFE)\n\nCertaines collectivités locales peuvent accorder, sur délibération :\n\n- **Une exonération de taxe foncière pendant 7 ans** :  \n  Déclaration à déposer auprès du Service des impôts des entreprises (SIE) avant le 1er janvier de la première année souhaitée.\n\n- **Une exonération de cotisation foncière des entreprises (CFE) pendant 7 ans**, réservée aux JEC créées avant le 31 décembre 2025 :  \n  Demande à faire auprès du SIE selon des délais précis en fonction de la situation de l’établissement.\n\n### Exonération de cotisations sociales URSSAF (réservée aux JEC créées avant le 31 décembre 2025)\n\nUne JEC créée avant le 31 décembre 2025 peut bénéficier d'une exonération de **cotisations patronales d'assurances sociales et d'allocations familiales**.\n\nL'exonération s'applique si les **2 conditions suivantes** sont respectées :\n\n- La part du montant des rémunérations mensuelles prise en compte ne doit pas dépasser **8 108,10 €**.\n- Le montant de l'exonération ne doit pas dépasser **235 500 € par établissement et par année civile**.\n\nLes rémunérations concernées sont celles versées aux personnes suivantes :\n\n> **Salariés exerçant une des fonctions suivantes** :  \n> - Ingénieur-chercheur  \n> - Technicien  \n> - Gestionnaire de projet de R&D  \n> - Juriste chargé de la protection industrielle et des accords de technologies liées au projet  \n> - Personnel chargé des tests pré-concurrentiels  \n> - Personnel affecté directement à la réalisation d'opérations de conception de prototype ou installation pilote de nouveaux produits  \n>\n> **Mandataires sociaux participant, à titre principal, aux activités suivantes** :  \n> - Projet de recherche et de développement de l'entreprise  \n> - Réalisation d'opérations de conception de prototypes ou installations pilotes de nouveaux produits\n\nPour les établissements créés ou supprimés en cours d'année, la limite d’exonération est proratisée au nombre de mois de l'année durant lesquels une rémunération a été versée.\n\nSi, au cours d'une année, l'entreprise ne répond plus aux conditions requises, elle perd le bénéfice de l'exonération pour l’année concernée et pour les suivantes tant qu’elle ne redevient pas éligible.\n\nPour bénéficier de l'exonération :\n\n- L'employeur doit être à jour de ses obligations déclaratives et de paiement.\n- Aucune déclaration préalable n’est nécessaire auprès de l’Urssaf.\n- L’entreprise applique elle-même l'exonération **mensuellement** en remplissant le [bordereau récapitulatif des cotisations](https://entreprendre.service-public.fr/vosdroits/F34059).\n\n### Choix entre régimes d’exonération\n\nUne JEC qui bénéficie de l'exonération d'impôt sur les bénéfices peut aussi demander à bénéficier du **crédit d'impôt recherche (CIR)**.\n\nEn revanche, elle **ne pourra pas cumuler** cette exonération avec les avantages accordés aux entreprises suivantes :\n\n- Entreprise nouvelle  \n- Entreprise créée en zone franche urbaine (**ZFU-TE**)  \n- Entreprise créée en zone de revitalisation rurale (**ZRR**)  \n- Entreprise créée dans un bassin urbain dynamique (**BUD**)  \n- Entreprise créée en zone de développement prioritaire (**ZDP**)\n\nSi l'entreprise remplit les conditions pour bénéficier de l'un de ces régimes, **elle doit opter pour le régime de la JEIC**. En effet, elle est soumise par défaut à l'un des régimes ci-dessus. En optant pour le régime JEIC, **elle renonce aux exonérations** que lui procurait l’autre régime.\n\nL’option pour le régime JEIC peut être exercée :\n\n- Dans les **9 mois suivant le début de son activité**  \n- Ou dans les **9 premiers mois de l'exercice comptable** au cours duquel l'option est exercée\n\n> **Cette option est irrévocable.**\n\n\n## En savoir plus\n\nConsultez la fiche **Jeune Entreprise de Croissance** sur [service-public.fr](https://www.service-public.fr) pour vérifier les conditions d’éligibilité et les exonérations applicables.\n"
+  },
+  {
+    "slug": "jeu",
+    "title": "Jeune Entreprise Universitaire (JEU)",
+    "description": "Une nouvelle entreprise qui investit dans la recherche et le développement (R&D) a le statut de jeune entreprise innovante (JEI), de jeune entreprise universitaire (JEU) ou de jeune entreprise de croissance (JEC). Elle peut bénéficier d'exonérations fiscales et sociales.",
+    "typeAide": {
+      "slug": "statut-fiscal",
+      "label": "Statut Fiscal",
+      "iconName": "ri:chat-check-line"
+    },
+    "instructeur": "DGFIP",
+    "usage": "jeune-entreprise",
+    "textesLoi": [
+      {
+        "label": "Code général des impôts : articles 44 sexies-0 A et sexies A",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044992166"
+      },
+      {
+        "label": "Décret n°2008-1560 du 31 décembre 2008 sur la convention liant une jeune entreprise innovante et un établissement d'enseignement supérieur",
+        "url": "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000020083856/"
+      },
+      {
+        "label": "Décret n°2004-581 du 21 juin 2004 instituant une exonération des cotisations patronales de sécurité sociale en faveur de la jeune entreprise innovante",
+        "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000250574/"
+      },
+      {
+        "label": "Bofip-Impôts n° BOI-BIC-CHAMP-80-20-20 relatif à l'exonération des JEI",
+        "url": "http://bofip.impots.gouv.fr/bofip/6385-PGP"
+      },
+      {
+        "label": "Bofip-Impôts n° BOI-lettre-000186-20140728- Modèle de demande d'avis au titre du dispositif de jeune entreprise innovante (JEI)",
+        "url": "http://bofip.impots.gouv.fr/bofip/7237-PGP"
+      },
+      {
+        "label": "Lettre circulaire n°2009-091 du 8 décembre 2009 sur l'exonération de cotisations patronales pour les JEU (PDF - 0)",
+        "url": "https://www.urssaf.fr/files/live/sites/urssaffr/files/outils-documentation/outils/lettres-circulaires/2009/ref_lc2009-091.pdf"
+      },
+      {
+        "label": "Lettre circulaire n°2015-0000048 du 20 octobre 2015 sur l'exonération de cotisations patronales pour les jeunes entreprises innovantes (PDF - 0)",
+        "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/content_migration/document/CIRC_ACOSS-2015-0000048_908651.pdf"
+      }
+    ],
+    "content": "Une nouvelle entreprise qui investit dans la recherche et le développement (R&D) a le statut de jeune entreprise innovante (JEI), de jeune entreprise universitaire (JEU) ou de jeune entreprise de croissance (JEC). Elle peut bénéficier d'exonérations fiscales et sociales.\n\nLe statut de Jeune entreprise universitaire (JEU) permet aux entreprises créées par des étudiants, jeunes diplômés ou enseignants-chercheurs de bénéficier d’exonérations fiscales et sociales si elles mènent des activités de recherche. \n\n## Comment en bénéficier ?\n\nAucune demande formelle n’est requise. Il suffit de mentionner le statut JEU dans la déclaration fiscale de l’entreprise et d’être en mesure de justifier du respect des conditions, en particulier du lien avec l’établissement public d’enseignement supérieur ou de recherche.\n\nUne entreprise qui souhaite savoir si elle remplit les conditions pour être une JEU peut envoyer à l'administration fiscale une demande d'avis.\n\nCette demande doit être faite en prenant en compte le modèle suivant : [Modèle de demande d'avis pour les statut de jeune entreprise universitaire (JEU)](https://bofip.impots.gouv.fr/bofip/7238-PGP.html/identifiant%3DBOI-LETTRE-000229-20140728)\n\nElle doit être adressée par lettre recommandée avec accusé de réception ou par remise directe contre décharge à la direction départementale des finances publiques dont l'entreprise dépend.\n\n## En savoir plus \n\n[Consultez la fiche Jeune Entreprise Universitaire sur service-public.fr](https://entreprendre.service-public.fr/vosdroits/F31188) pour vérifier les conditions d'éligibilité, les critères précis à respecter, ainsi que les exonérations fiscales et sociales possibles."
+  },
+  {
+    "slug": "cir",
+    "title": "Crédit Impôt Recherche (CIR)",
+    "description": "Le crédit d'impôt recherche (CIR) a pour but d'encourager les entreprises à engager des activités de recherche et développement (R&D).",
+    "typeAide": {
+      "slug": "credit-impot",
+      "label": "Crédit d'impôt",
+      "iconName": "ri:money-euro-circle-line"
+    },
+    "instructeur": "DGFIP",
+    "usage": "credit-impot",
+    "textesLoi": [
+      {
+        "label": "Code général des impôts : article 199 ter B",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037988080"
+      },
+      {
+        "label": "Code général des impôts : article 220 B",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006303545"
+      },
+      {
+        "label": "Code général des impôts : article 244 quater B",
+        "url": "https://www.legifrance.gouv.fr/codes/id/LEGIARTI000030023561"
+      },
+      {
+        "label": "Code général des impôts, annexe 3 : articles 49 septies F à 49 septies N",
+        "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006162216"
+      },
+      {
+        "label": "Livre des procédures fiscales : articles L10 et suivants",
+        "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006163088"
+      },
+      {
+        "label": "Livre des procédures fiscales : articles L13 à L13BA",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042914615"
+      },
+      {
+        "label": "Livre des procédures fiscales : article L45 B",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044992293"
+      },
+      {
+        "label": "Livre des procédures fiscales : article L80B",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047620657"
+      },
+      {
+        "label": "Livre des procédures fiscales : articles L227 à L233",
+        "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006180074/"
+      },
+      {
+        "label": "Bofip-Impôts n°BOI-BIC-RICI-10-10 relatif au crédit impôt recherche (CIR)",
+        "url": "http://bofip.impots.gouv.fr/bofip/4678-PGP.html"
+      },
+      {
+        "label": "Bofip-Impôts n°BOI-BIC-RICI-10-10 relatif au CIR - champ d'application",
+        "url": "http://bofip.impots.gouv.fr/bofip/6486-PGP.html"
+      }
+    ],
+    "content": "Le crédit d'impôt recherche (CIR) a pour but d'encourager les entreprises à engager des activités de recherche et développement (R&D). Le taux du CIR varie selon la localisation géographique de l'entreprise.\n\n## Comment bénéficier du Crédit d'impôt recherche (CIR) ?\n\nPour bénéficier du Crédit d’impôt recherche (CIR), l’entreprise doit déclarer ses dépenses via **[le formulaire n° 2069-A-SD](https://www.impots.gouv.fr/formulaire/2069-a-sd/credit-dimpot-en-faveur-de-la-recherche)**. Les modalités et pièces complémentaires à fournir dépendent du montant total de dépenses de R&D déclarées et du régime d’imposition de l’entreprise (IS ou IR).\n\n#### Entreprises déclarant moins de 10 millions d'euros de dépenses de R&D\n\n- Si l’entreprise est soumise à l’impôt sur les sociétés (IS) : La déclaration doit être effectuée au moment du relevé de solde de l’IS, c’est-à-dire au plus tard le 15 du 4ᵉ mois suivant la clôture de l’exercice.\n- Si l’entreprise est soumise à l’impôt sur le revenu (IR) : La déclaration doit être effectuée au moment de la déclaration de résultats, soit au plus tard 15 jours après le 2ᵉ jour ouvré suivant le 1ᵉʳ mai.\n\nPièce à fournir : [Formulaire n° 2069-A-SD uniquement](https://www.impots.gouv.fr/formulaire/2069-a-sd/credit-dimpot-en-faveur-de-la-recherche).\n\n#### Entreprises déclarant entre 10 et 100 millions d'euros de dépenses de R&D\n\n- Si l’entreprise est soumise à l’impôt sur les sociétés (IS) : Déclaration à effectuer au moment du relevé de solde de l’IS, soit au plus tard le 15 du 4ᵉ mois suivant la clôture de l’exercice.\n- Si l’entreprise est soumise à l’impôt sur le revenu (IR) : Déclaration à effectuer au moment de la déclaration de résultats, soit au plus tard 15 jours après le 2ᵉ jour ouvré suivant le 1ᵉʳ mai.\n\nPièces à fournir : \nEn plus du [formulaire n° 2069-A-SD](https://www.impots.gouv.fr/formulaire/2069-a-sd/credit-dimpot-en-faveur-de-la-recherche), l’entreprise doit joindre le formulaire n° 2069-A-1-SD, précisant :\n- la part de titulaires d’un doctorat financés par les dépenses de R&D ou recrutés sur cette base,\n- le nombre d’équivalents temps plein (ETP) correspondants,\n- leur rémunération moyenne.\n\n#### Entreprises déclarant plus de 100 millions d'euros de dépenses de R&D\n\n - Si l’entreprise est soumise à l’impôt sur les sociétés (IS) : Déclaration à effectuer au moment du relevé de solde de l’IS, soit au plus tard le 15 du 4ᵉ mois suivant la clôture de l’exercice.\n - Si l’entreprise est soumise à l’impôt sur le revenu (IR) : Déclaration à effectuer au moment de la déclaration de résultats, soit au plus tard 15 jours après le 2ᵉ jour ouvré suivant le 1ᵉʳ mai.\n\nPièces à fournir :\n[Le formulaire n° 2069-A-1-SD](https://www.impots.gouv.fr/formulaire/2069-a-sd/credit-dimpot-en-faveur-de-la-recherche) doit comporter les informations détaillées suivantes :\n- Une description de la nature des travaux de recherche en cours\n- L’état d’avancement des programmes\n- Les moyens humains et matériels (directs ou indirects) consacrés à la R&D\n- La part de titulaires d’un doctorat, le nombre d’ETP concernés et leur rémunération moyenne\n- La localisation des moyens mobilisés\n\n## En savoir plus \n\n[Consultez la fiche Crédit d'impôt recherche (CIR) sur le site service-public.fr](https://entreprendre.service-public.fr/vosdroits/F23533)\n"
+  },
+  {
+    "slug": "cii",
+    "title": "Crédit d'impôt innovation (CII)",
+    "description": "Le crédit d'impôt innovation (CII) est une extension du crédit d'impôt recherche (CIR) qui s'applique aux dépenses effectuées jusqu'au 31 décembre 2027 par des PME.",
+    "typeAide": {
+      "slug": "credit-impot",
+      "label": "Crédit d'impôt",
+      "iconName": "ri:money-euro-circle-line"
+    },
+    "instructeur": "DGFIP",
+    "usage": "credit-impot",
+    "textesLoi": [
+      {
+        "label": "Code général des impôts : article 244 quater B",
+        "url": "https://www.legifrance.gouv.fr/codes/id/LEGIARTI000030023561"
+      }
+    ],
+    "content": "Le crédit d'impôt innovation (CII) est une extension du crédit d'impôt recherche (CIR) qui s'applique aux dépenses effectuées jusqu'au 31 décembre 2027 par des PME. Les dépenses concernées sont liées à la réalisation d'opération de conception de prototypes ou d'installations pilotes d'un nouveau produit.\n\n### Comment bénéficier du crédit d'impôt innovation ?\n\nPour bénéficier du crédit d'impôt innovation (CII), l'entreprise doit déclarer ses dépenses sur le même formulaire que le Crédit d'impôt en faveur de la recherche :\n\n- Formulaire n° 2069-A-SD, à joindre à la déclaration de résultats  \n  [Voir la fiche « Crédit d'impôt en faveur de la recherche (CIR) »](https://entreprendre.service-public.fr/vosdroits/R14269)\n\n<br>\n\n**Délais de dépôt selon le régime fiscal**\n\n- Si l’entreprise est soumise à l’impôt sur les sociétés (IS) :  \n  La demande doit être envoyée **au plus tard le 15 du 4ᵉ mois suivant la clôture de l’exercice**.\n\n- Si l’entreprise est soumise à l’impôt sur le revenu (IR) :  \n  La demande doit être envoyée **au plus tard 15 jours après le 2ᵉ jour ouvré suivant le 1ᵉʳ mai**.\n\n**Dépôt en ligne obligatoire**\n\nLa demande doit être effectuée via l’un des services en ligne suivants :\n\n- [Compte fiscal en ligne pour les professionnels (mode EFI)](https://entreprendre.service-public.fr/vosdroits/R14668)\n- [Téléprocédure EDI-TDFC](https://entreprendre.service-public.fr/vosdroits/R62214)\n\n## En savoir plus sur le Crédit d'impôt innovation\n\n[Consultez la fiche Crédit d'impôt innovation (CII) sur le site service-public.fr](https://entreprendre.service-public.fr/vosdroits/F35494) pour obtenir le détail des conditions d'éligibilité, du type de projet éligibile, du type de dépenses pouvant bénéficier du CII.\n\n"
+  },
+  {
+    "slug": "cico",
+    "title": "Crédit d'impôt en faveur de la recherche collaborative (CICo)",
+    "description": "Une entreprise ayant conclu un contrat avec un organisme de recherche et de diffusion des connaissances (ORDC) peut bénéficier d'un crédit d'impôt en faveur de la recherche collaborative (CICo). Le crédit d'impôt varie entre 40 % et 50 % du montant des dépenses facturées selon la taille de l'entreprise.",
+    "typeAide": {
+      "slug": "credit-impot",
+      "label": "Crédit d'impôt",
+      "iconName": "ri:money-euro-circle-line"
+    },
+    "instructeur": "DGFIP",
+    "usage": "credit-impot",
+    "textesLoi": [
+      {
+        "label": "Code général des impôts : articles 49 septies V à 49 septies VF",
+        "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069574/LEGISCTA000006162220/#LEGISCTA000046055242"
+      },
+      {
+        "label": "Code général des impôts : articles 244 quater B à 244 quater B bis",
+        "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069577/LEGISCTA000006180017/#LEGISCTA000006180017"
+      }
+    ],
+    "content": "Une entreprise ayant conclu un contrat avec un organisme de recherche et de diffusion des connaissances (ORDC) peut bénéficier d'un crédit d'impôt en faveur de la recherche collaborative (CICo). Le crédit d'impôt varie entre 40 % et 50 % du montant des dépenses facturées selon la taille de l'entreprise.\n\n## Comment bénéficier du CICo ?\n\nPour bénéficier du **crédit d'impôt en faveur de la recherche collaborative (CICo)**, l'entreprise doit effectuer une déclaration.\n\nLe formulaire à utiliser dépend du **régime d’imposition** de l’entreprise :\n\n#### Entreprise soumise à l’impôt sur les sociétés (IS)\n\nL’entreprise doit déposer certains documents auprès du **Service des impôts des entreprises (SIE)** dont elle dépend :\n\n- **Déclaration n° 2069-A-SD** :  \n  [Crédit d’impôt en faveur de la recherche (CIR)](https://www.impots.gouv.fr/formulaire/2069-a-sd/credit-dimpot-en-faveur-de-la-recherche)\n\n- **Relevé de solde n° 2572** :  \n  [Impôt sur les sociétés (IS) – Relevé de solde](https://www.impots.gouv.fr/formulaire/2572-sd/releve-de-solde)\n\n> **À savoir** : dans un groupe de sociétés, c’est la société mère qui dépose les documents pour chaque société fille concernée.\n\n#### Entreprise soumise à l’impôt sur le revenu (IR)\n\nL’entreprise doit déposer la **déclaration n° 2069-A-SD** avec sa **déclaration de résultat** ([BIC – Bénéfices industriels et commerciaux](https://entreprendre.service-public.fr/vosdroits/F32919) ou [BNC – Bénéfices non commerciaux](https://entreprendre.service-public.fr/vosdroits/F32105)) au service des impôts des entreprises (SIE) dont elle dépend :\n\n[Crédit d’impôt en faveur de la recherche (CIR)](https://www.impots.gouv.fr/formulaire/2069-a-sd/credit-dimpot-en-faveur-de-la-recherche)\n\n## En savoir plus \n\n[Consultez la fiche Crédit d'impôt en faveur de la recherche collaborative (CICo)) sur le site service-public.fr](https://entreprendre.service-public.fr/vosdroits/F36528)\n\n\n"
+  }
+]

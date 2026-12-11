@@ -1,5 +1,11 @@
 # CHANGELOG
 
+### 1.9.0
+- Fonctionnalités :
+  - Site statique du simulateur d'aides à l'innovation et du script d'intégration, publié sur GitHub Pages sans serveur ni base de données
+- Corrections :
+  - Exécution des tests de la CI sur Ubuntu 24.04, prise en charge par Playwright 1.55
+
 ### 1.8.1
 - Fonctionnalités :
   - Filtrage des statistiques pour n'afficher que les simulateurs publiés

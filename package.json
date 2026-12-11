@@ -38,6 +38,8 @@
     "detect:icons": "node scripts/detect_icons.js",
     "build:icons": "node scripts/build_icons.js",
     "build:publicodes": "node scripts/build_publicodes.js",
+    "dev:static": "vite --config vite.static.config.ts",
+    "build:static": "vite build --config vite.static.config.ts",
     "lint": "eslint .",
     "format": "eslint --fix .",
     "typecheck": "pnpm run typecheck:backend && pnpm run typecheck:frontend && pnpm run typecheck:e2e-tests",

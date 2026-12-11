@@ -68,6 +68,18 @@ Voir toutes les commandes avec `make help`.
 | **Format** | `pnpm format` | Formate le code |
 | **DB Shell** | `make db-shell` | Accès SQL direct à la base de données |
 
+## Site statique du simulateur d'aides à l'innovation
+
+Le dossier `static/` construit un site statique qui sert le simulateur `entreprise-innovation` et le script `iframe-integration.js`, sans serveur ni base de données. Il reprend les pages et composants de `inertia/`. Le calcul se fait dans le navigateur, et les résultats restent dans la session du navigateur.
+
+```bash
+pnpm build:publicodes
+pnpm dev:static    # http://localhost:5173/simulateurs/entreprise-innovation?iframe=true
+pnpm build:static  # static/dist
+```
+
+Les textes des aides sont dans `static/aides.json`, et les CGU dans `static/pages.json`. Le workflow `.github/workflows/static-site.yml` publie le site sur GitHub Pages à chaque push sur `main`.
+
 ## Licence
 
 [AGPL-3.0](LICENSE)
